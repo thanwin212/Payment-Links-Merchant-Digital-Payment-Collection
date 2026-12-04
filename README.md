@@ -2,11 +2,11 @@
 
 ## Project overview
 
-Led the product definition and delivery coordination for Pay10 Payment Links, an app-first digital payment collection solution enabling merchants to generate and share secure payment URLs without requiring a POS terminal, physical customer presence or website integration. The MVP focused on fixed-amount, single-use payment links, secure hosted checkout, Pay10 and Pay by Bank payment methods, merchant pricing configuration, and integration with existing payment processing, refunds, settlements and reconciliation capabilities.
+Led the project and delivery coordination for Pay10 Payment Links, an app-first digital payment collection solution enabling merchants to generate and share secure payment URLs without requiring a POS terminal, physical customer presence or website integration. The MVP focused on fixed-amount, single-use payment links, secure hosted checkout, Pay10 and Pay by Bank payment methods, merchant pricing configuration, and integration with existing payment processing, refunds, settlements and reconciliation capabilities.
 
 ## My role: Program Manager
 
-Defined the product scope, stakeholders engagement plan, risk and timeline. Coordinated Product, Engineering, QA, Sales, Finance, Compliance, Risk and Operations to address dependencies and resolve open business and technical decisions. Worked with technology teams on payment lifecycle management, API integration, transaction mapping, payment retries, idempotency and duplicate-payment prevention. Defined integration requirements for existing transaction, refund, settlement and reconciliation workflows. Established MVP acceptance criteria, success metrics, release dependencies and exit criteria. Identified future roadmap opportunities, including reusable links, bulk generation, recurring payments, automated reminders and external payment link APIs.
+Defined the product scope together with Product Lead, stakeholders engagement plan, risk and timeline. Coordinated Product, Engineering, QA, Sales, Finance, Compliance, Risk and Operations to address dependencies and resolve open business and technical decisions. Worked with technology teams on payment lifecycle management, API integration, transaction mapping, payment retries, idempotency and duplicate-payment prevention. Defined integration requirements for existing transaction, refund, settlement and reconciliation workflows. Established MVP acceptance criteria, success metrics, release dependencies and exit criteria. Identified future roadmap opportunities, including reusable links, bulk generation, recurring payments, automated reminders and external payment link APIs.
 
 ## Key outcomes – Product scope and intended capabilities
 
